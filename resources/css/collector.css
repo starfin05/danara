@@ -80,7 +80,7 @@ body{
     background:#fff;
     border-radius:18px;
     padding:24px;
-    box-shadow:0 10px 25px rgba(0,0,0,.05);
+    box-shadow:0 11px 25px rgba(0,0,0,.05);
     transition:.3s;
 }
 
@@ -291,7 +291,7 @@ body{
 .loan-row .btn-detail{
     background:linear-gradient(135deg,#16A34A,#22C55E);
     padding:10px 22px;
-    border-radius:12px;
+    border-radius:13px;
     font-weight:700;
     box-shadow:0 6px 16px rgba(22,163,74,.3);
 }
