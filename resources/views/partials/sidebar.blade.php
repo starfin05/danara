@@ -11,28 +11,33 @@
 
     <nav class="sidebar-menu">
 
-        <a href="{{ route('dashboard') }}" class="menu-item active">
+        <a href="{{ route('dashboard') }}" class="menu-item">
             <span>🏠</span>
             <span>Dashboard</span>
         </a>
 
-        <a href="#" class="menu-item">
-            <span>💳</span>
-            <span>Pinjaman</span>
+        <a href="{{ route('loan.index') }}" class="menu-item">
+            <span>💰</span>
+            <span>Ajukan Pinjaman</span>
         </a>
 
-        <a href="#" class="menu-item">
+        <a href="{{ route('installments.index') }}" class="menu-item">
+            <span>📋</span>
+            <span>Tagihan Saya</span>
+        </a>
+
+        <a href="{{ route('payments.index') }}" class="menu-item">
             <span>📄</span>
-            <span>Transaksi</span>
+            <span>Riwayat Transaksi</span>
         </a>
 
-        <a href="#" class="menu-item">
+        <a href="{{ route('profile.edit') }}" class="menu-item">
             <span>👤</span>
             <span>Profil</span>
         </a>
 
         <a href="#" class="menu-item">
-            <span>⚙</span>
+            <span>⚙️</span>
             <span>Pengaturan</span>
         </a>
 

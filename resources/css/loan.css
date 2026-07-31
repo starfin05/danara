@@ -1,0 +1,902 @@
+
+
+.loan-top small{
+
+    font-size:15px;
+
+    opacity:.9;
+
+}
+
+.loan-top h1{
+
+    margin-top:12px;
+
+    font-size:48px;
+
+    font-weight:700;
+
+}
+
+.loan-status{
+
+    display:inline-block;
+
+    margin-top:18px;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.loan-middle{
+
+    margin:35px 0;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:12px;
+
+    background:rgba(255,255,255,.25);
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    background:#ffffff;
+
+    border-radius:50px;
+
+}
+
+
+.loan-bottom small{
+
+    display:block;
+
+    opacity:.9;
+
+    margin-bottom:5px;
+
+}
+
+.loan-bottom strong{
+
+    font-size:24px;
+
+}
+
+.loan-detail-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ===========================
+   HERO LOAN PREMIUM
+=========================== */
+
+.loan-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:26px;
+
+    padding:35px;
+
+    background:linear-gradient(135deg,#16A34A,#22C55E);
+
+    color:#fff;
+
+    box-shadow:0 20px 45px rgba(22,163,74,.25);
+
+}
+
+.loan-pattern{
+
+    position:absolute;
+
+    right:-20px;
+
+    top:-20px;
+
+    font-size:170px;
+
+    color:rgba(255,255,255,.08);
+
+    transform:rotate(-20deg);
+
+}
+
+.loan-label{
+
+    display:inline-block;
+
+    padding:7px 16px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    font-size:12px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.loan-card h2{
+
+    font-size:32px;
+
+    margin-bottom:12px;
+
+}
+
+.loan-card p{
+
+    width:70%;
+
+    line-height:1.7;
+
+    color:rgba(255,255,255,.9);
+
+    margin-bottom:30px;
+
+}
+
+.loan-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 26px;
+
+    border-radius:999px;
+
+    background:#fff;
+
+    color:#16A34A;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.loan-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.loan-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.loan-header span{
+
+    font-size:15px;
+
+    opacity:.9;
+
+}
+
+.loan-status{
+
+    background:rgba(255,255,255,.18);
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+}
+
+.loan-card h1{
+
+    font-size:42px;
+
+    margin:18px 0;
+
+}
+
+.loan-info{
+
+    display:flex;
+
+    gap:60px;
+
+    margin-bottom:28px;
+
+}
+
+.loan-info small{
+
+    display:block;
+
+    opacity:.8;
+
+}
+
+.loan-info strong{
+
+    font-size:20px;
+
+}
+
+/*=====================================
+ HERO AJUKAN PINJAMAN
+======================================*/
+
+.loan-page{
+
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+
+}
+
+.loan-hero{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#16A34A,#22C55E);
+
+    border-radius:28px;
+
+    padding:45px;
+
+    color:#fff;
+
+    box-shadow:0 18px 45px rgba(22,163,74,.25);
+
+}
+
+.loan-hero-left{
+
+    width:60%;
+
+}
+
+.hero-badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.loan-hero h1{
+
+    font-size:40px;
+
+    margin-bottom:16px;
+
+}
+
+.loan-hero p{
+
+    width:85%;
+
+    line-height:1.8;
+
+    color:rgba(255,255,255,.92);
+
+    font-size:16px;
+
+}
+
+.loan-hero-icon{
+
+    font-size:170px;
+
+    color:rgba(255,255,255,.10);
+
+}
+
+/*==================================================
+    LAYOUT
+==================================================*/
+
+.loan-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:28px;
+
+    margin-top:35px;
+
+}
+
+/*==================================================
+    CARD
+==================================================*/
+
+.loan-form-card,
+.loan-summary-card{
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:32px;
+
+    box-shadow:0 10px 35px rgba(15,23,42,.08);
+
+}
+
+.loan-form-card h2,
+.loan-summary-card h2{
+
+    font-size:24px;
+
+    margin-bottom:8px;
+
+    color:#1E293B;
+
+}
+
+.loan-form-card p{
+
+    color:#64748B;
+
+    margin-bottom:28px;
+
+}
+
+/*==================================================
+    FORM
+==================================================*/
+
+.form-group{
+
+    margin-bottom:24px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+    width:100%;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:16px;
+
+    padding:15px 18px;
+
+    font-size:15px;
+
+    background:#F8FAFC;
+
+    transition:.25s;
+
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+
+    outline:none;
+
+    border-color:#16A34A;
+
+    background:#fff;
+
+    box-shadow:0 0 0 4px rgba(22,163,74,.10);
+
+}
+
+/*==================================================
+    PILIHAN TENOR
+==================================================*/
+
+.payment-type{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:16px;
+
+}
+
+.payment-card{
+
+    border:2px solid #E2E8F0;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.25s;
+
+}
+
+.payment-card:hover{
+
+    border-color:#16A34A;
+
+    background:#F0FDF4;
+
+}
+
+.payment-card input{
+
+    width:20px;
+
+    height:20px;
+
+}
+
+.payment-card strong{
+
+    display:block;
+
+    color:#1E293B;
+
+}
+
+.payment-card small{
+
+    color:#64748B;
+
+}
+
+/*==================================================
+    BUTTON
+==================================================*/
+
+.submit-loan{
+
+    width:100%;
+
+    margin-top:12px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#16A34A,#22C55E);
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.submit-loan:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 15px 35px rgba(22,163,74,.30);
+
+}
+
+/*==================================================
+    RINGKASAN
+==================================================*/
+
+.summary-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px 0;
+
+    border-bottom:1px solid #EDF2F7;
+
+}
+
+.summary-row:last-child{
+
+    border-bottom:none;
+
+}
+
+.summary-row span{
+
+    color:#64748B;
+
+}
+
+.summary-row strong{
+
+    color:#1E293B;
+
+    font-size:16px;
+
+}
+
+.summary-row.total{
+
+    margin-top:8px;
+
+}
+
+.summary-row.total strong{
+
+    color:#16A34A;
+
+    font-size:22px;
+
+}
+
+.loan-summary-card hr{
+
+    border:none;
+
+    border-top:1px dashed #CBD5E1;
+
+    margin:20px 0;
+
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+.loan-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.payment-type{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/*==================================================
+    PAYMENT TYPE
+==================================================*/
+
+.payment-type{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:12px;
+
+}
+
+/*==================================================
+    PAYMENT CARD PREMIUM
+==================================================*/
+
+.payment-card{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:20px 22px;
+
+    border:2px solid #E5E7EB;
+
+    border-radius:22px;
+
+    background:#FFFFFF;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+    overflow:hidden;
+
+}
+
+.payment-card input{
+
+    display:none;
+
+}
+
+/* Hover */
+
+.payment-card:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#22C55E;
+
+    box-shadow:0 18px 40px rgba(22,163,74,.12);
+
+}
+
+/*==================================================
+    ICON
+==================================================*/
+
+.payment-icon{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:18px;
+
+    background:#F0FDF4;
+
+    color:#16A34A;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    transition:.25s;
+
+}
+
+/*==================================================
+    TEXT
+==================================================*/
+
+.payment-info{
+
+    flex:1;
+
+}
+
+.payment-info strong{
+
+    display:block;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:#1E293B;
+
+    margin-bottom:4px;
+
+}
+
+.payment-info small{
+
+    display:block;
+
+    font-size:14px;
+
+    color:#64748B;
+
+}
+
+/*==================================================
+    CHECK ICON
+==================================================*/
+
+.payment-check{
+
+    width:34px;
+
+    height:34px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    color:#CBD5E1;
+
+    transition:.25s;
+
+}
+
+/*==================================================
+    ACTIVE
+==================================================*/
+
+.payment-card:has(input:checked){
+
+    background:linear-gradient(
+        135deg,
+        #F0FDF4,
+        #ECFDF5
+    );
+
+    border-color:#16A34A;
+
+    box-shadow:0 18px 40px rgba(22,163,74,.18);
+
+}
+
+.payment-card:has(input:checked)::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    bottom:0;
+
+    width:6px;
+
+    background:#16A34A;
+
+}
+
+.payment-card:has(input:checked) .payment-icon{
+
+    background:#16A34A;
+
+    color:#fff;
+
+}
+
+.payment-card:has(input:checked) .payment-check{
+
+    color:#16A34A;
+
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.payment-type{
+
+grid-template-columns:1fr;
+
+}
+
+.payment-card{
+
+padding:18px;
+
+}
+
+.payment-icon{
+
+width:52px;
+
+height:52px;
+
+font-size:20px;
+
+}
+
+}
+
+/*==================================
+    KTP PREVIEW
+==================================*/
+
+.ktp-preview{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.ktp-preview img{
+
+    width:100%;
+
+    max-width:360px;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    border:2px dashed #D1D5DB;
+
+    background:#F8FAFC;
+
+}

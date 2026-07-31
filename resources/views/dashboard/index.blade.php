@@ -1,32 +1,25 @@
 @extends('layouts.dashboard')
 
-@section('title', 'Dashboard')
+@section('title','Dashboard')
 
 @section('content')
 
-<section class="welcome">
+@include('dashboard.partials.greeting')
 
-    <span class="welcome-badge">
-        👋 Halo, {{ explode(' ', Auth::user()->name)[0] }}
-    </span>
+@if(!$hasLoan)
 
-    <h1>
-        Selamat Datang Kembali
-    </h1>
+    @include('dashboard.partials.loan-card')
 
-    <p>
-        Kelola pinjaman, pembayaran, dan riwayat transaksi Anda dengan mudah melalui Dashboard DANARA.
-    </p>
+@else
 
-</section>
-@include('dashboard.partials.loan-card')
+    @include('dashboard.partials.active-loan')
+
+@endif
 
 @include('dashboard.partials.quick-menu')
 
 @include('dashboard.partials.status-card')
 
 @include('dashboard.partials.chart')
-
-@include('dashboard.partials.history')
 
 @endsection

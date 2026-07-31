@@ -16,9 +16,17 @@ class ProfileController extends Controller
      */
     public function edit(Request $request): View
     {
-        return view('profile.edit', [
-            'user' => $request->user(),
-        ]);
+        $user = $request->user();
+
+        if ($user->role === 'admin') {
+            return view('admin.profile', compact('user'));
+        }
+
+        if ($user->role === 'collector') {
+            return view('collector.profile', compact('user'));
+        }
+
+        return view('dashboard.profile', compact('user'));
     }
 
     /**

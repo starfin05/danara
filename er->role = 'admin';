@@ -1,0 +1,11 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#7524
+    [34mid[39m: [35m5[39m,
+    [34mname[39m: [32m"[39m[32mStarfin Zalukhu[39m[32m"[39m,
+    [34memail[39m: [32m"[39m[32mstarfinzalukhun@gmail.com[39m[32m"[39m,
+    [34memail_verified_at[39m: [36mnull[39m,
+    #[33mpassword[39m: [32m"[39m\$[32m2y[39m\$[32m12[39m\$[32mvGMGvef.hgPYiLGfobh4MOeem/MT6GUSwm062tSuLWQo.zhHtgMdu[39m[32m"[39m,
+    #[33mremember_token[39m: [36mnull[39m,
+    [34mcreated_at[39m: [32m"[39m[32m2026-07-28 08:03:39[39m[32m"[39m,
+    [34mupdated_at[39m: [32m"[39m[32m2026-07-28 08:03:39[39m[32m"[39m,
+    [34mrole[39m: [32m"[39m[32mnasabah[39m[32m"[39m,
+  }
